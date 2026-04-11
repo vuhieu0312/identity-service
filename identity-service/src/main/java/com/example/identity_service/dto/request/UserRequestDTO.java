@@ -135,4 +135,12 @@ public class UserRequestDTO implements Serializable {
     public void setPassword(@NotNull(message = "password must be not null") String password) {
         this.password = password;
     }
+
+    public @NotNull(message = "type must be not null") String getType() {
+        return type;
+    }
+
+    public void setType(@NotNull(message = "type must be not null") String type) {
+        this.type = type;
+    }
 }
